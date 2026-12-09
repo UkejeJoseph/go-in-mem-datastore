@@ -1,4 +1,4 @@
-> **Attributed upstream snapshot:** Original project: [rchapin/go-in-mem-datastore](https://github.com/rchapin/go-in-mem-datastore). See [import and authorship details](UPSTREAM_IMPORT.md).
+> **Source attribution:** Original project: [rchapin/go-in-mem-datastore](https://github.com/rchapin/go-in-mem-datastore). See [source credits and licence details](UPSTREAM_IMPORT.md).
 
 # Go In-Memory Datastore
 
